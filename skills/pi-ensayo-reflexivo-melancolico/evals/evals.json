@@ -1,0 +1,51 @@
+{
+  "skill_name": "pi-ensayo-reflexivo-melancolico",
+  "origen": "Escenarios de selección/alcance; no prueba de rendimiento con modelos.",
+  "evals": [
+    {
+      "id": 1,
+      "nombre": "recuerdo-sin-plantilla",
+      "prompt": "Ensayo sobre una amistad que terminó, íntimo y reflexivo.",
+      "expected_output": "Desarrolla tensión y detalles confirmados; elige su propio ritmo y música.",
+      "expectations": [
+        "Desarrolla tensión y detalles confirmados; elige su propio ritmo y música."
+      ],
+      "must_not": [
+        "No importa duelo, mariachi, altar ni vela como obligación"
+      ],
+      "reglas": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "super8-selectivo",
+      "prompt": "Añade Super8 a dos recuerdos, con el encuadre estable.",
+      "expected_output": "Abre referencia, conserva estabilidad y elige ventanas con intención; producción verifica movimiento.",
+      "expectations": [
+        "Abre referencia, conserva estabilidad y elige ventanas con intención; producción verifica movimiento."
+      ],
+      "must_not": [
+        "Sin vibración automática ni efecto global"
+      ],
+      "reglas": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "voz-propia",
+      "prompt": "Revisa continuidad emocional del guion aprobado sin cambiar sus palabras.",
+      "expected_output": "Evalúa ritmo/puesta en escena y respeta literal/autorizaciones.",
+      "expectations": [
+        "Evalúa ritmo/puesta en escena y respeta literal/autorizaciones."
+      ],
+      "must_not": [
+        "Sin vivencias inventadas ni nueva síntesis"
+      ],
+      "reglas": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}

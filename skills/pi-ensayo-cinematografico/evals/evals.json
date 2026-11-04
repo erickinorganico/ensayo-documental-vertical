@@ -1,0 +1,51 @@
+{
+  "skill_name": "pi-ensayo-cinematografico",
+  "origen": "Escenarios de selección/alcance; no prueba de rendimiento con modelos.",
+  "evals": [
+    {
+      "id": 1,
+      "nombre": "dune",
+      "prompt": "Hazlo como Dune con otro tema.",
+      "expected_output": "Conserva gramática de Dune y adapta fuentes/metáforas.",
+      "expectations": [
+        "Conserva gramática de Dune y adapta fuentes/metáforas."
+      ],
+      "must_not": [
+        "Sin importar duelo/mariachi automáticamente"
+      ],
+      "reglas": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "melancolia",
+      "prompt": "Haz un ensayo íntimo y melancólico.",
+      "expected_output": "Deriva a pi-ensayo-reflexivo-melancolico y producción común.",
+      "expectations": [
+        "Deriva a pi-ensayo-reflexivo-melancolico y producción común."
+      ],
+      "must_not": [
+        "No aplica épica Dune por defecto"
+      ],
+      "reglas": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "musica",
+      "prompt": "Cambia sólo la banda aprobada.",
+      "expected_output": "Carga producción y conserva imagen válida.",
+      "expectations": [
+        "Carga producción y conserva imagen válida."
+      ],
+      "must_not": [
+        "No render visual completo por rutina"
+      ],
+      "reglas": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}

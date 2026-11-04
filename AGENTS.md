@@ -1,10 +1,14 @@
-# Estilos audiovisuales de Erick
+# Estilos y producción audiovisual
 
-Este repositorio conserva dos tratamientos distintos. Lee únicamente la entrada pertinente:
+Leer sólo la entrada correspondiente:
 
-- Café / Wikimedia Vertical / ensayo documental vertical9:16: `SKILL.md` original y `plantillas/`.
-- Ensayo serio / como Dune / cinematográfico: `skills/pi-ensayo-cinematografico/SKILL.md` y sus referencias.
+- Íntimo/reflexivo/melancólico de PI: `skills/pi-ensayo-reflexivo-melancolico/SKILL.md`.
+- Dune o ensayo serio cinematográfico con esa referencia: `skills/pi-ensayo-cinematografico/SKILL.md`.
+- Ejecución general (montaje, animación, audio, color, render y QA): `skills/produccion-audiovisual/SKILL.md`, con el estilo vigente del encargo.
+- Café/Wikimedia Vertical: `SKILL.md` original y `plantillas/`; conservar su flujo.
 
-La aprobación humana del31/oct/2026 aplica a Dune v4 y autoriza conservarlo como estilo para videos serios. No borrar ni alterar el original café, sus hashes SNAPSHOT.json o el máster aprobado. No importar notificaciones de café al tratamiento cinematográfico.
+Instalar las tres skills hermanas con `scripts/install_style.py`. No copiar una estética de la herramienta por defecto a todos los géneros. Las decisiones concretas de Día de Muertos viven en su referencia de pieza. El café original, SNAPSHOT.json y máster Dune aprobado se conservan sin alterarlos.
 
-Conservar voz literal, expediente, versiones, renderers, autorizaciones y evidencia. La disponibilidad de skills no autoriza nuevas generaciones pagadas, publicación, cambios de cuenta/modelo o recurrencia. El repositorio público contiene lógica y referencias; los medios/recibos privados se archivan localmente por manifiesto.
+La producción común selecciona sólo las herramientas necesarias; no reemplaza sus contratos ni obliga a usar HyperFrames/Tesseract cuando el proyecto ya tiene otro renderer. Conservar voz literal, expediente, versiones, calendario, autorizaciones, cuentas/modelos y evidencia. La instalación no activa medios pagados, publicación, agentes ni recurrencia.
+
+Este repo público conserva lógica, referencias y assets con licencia incluida; medios/recibos/historiales privados viven fuera por manifiesto. Reutilizar correcciones en capas afectadas y QA vigente de partes idénticas; no prometer ETA sin una medición reciente.

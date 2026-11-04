@@ -1,64 +1,62 @@
-# Estilos audiovisuales · Pensamientos Inorgánicos
+# Estilos y producción audiovisual · Pensamientos Inorgánicos
 
-Dos estilos de edición conservados por separado para Codex y Claude. **El estilo cinematográfico Dune v4 fue aprobado por Erick el 31/oct/2026 para sus videos serios**, incluyendo guion, audiovisual y música.
+El estilo decide la intención; la producción realiza y verifica el montaje. El conjunto separa ambas responsabilidades para Codex y Claude, conservando las referencias humanas y el café original.
 
-| Petición | Entrada |
-|---|---|
-| «Como Dune», «ensayo serio cinematográfico» | [pi-ensayo-cinematografico](skills/pi-ensayo-cinematografico/SKILL.md) · Tesseract + HyperFrames + ElevenLabs |
-| «Como el café», «Wikimedia Vertical» | [ensayo-documental-vertical](SKILL.md) · tratamiento original 9:16 |
+| Petición | Skill de estilo | Ejecución común |
+|---|---|---|
+| Ensayo íntimo, reflexivo o melancólico | [pi-ensayo-reflexivo-melancolico](skills/pi-ensayo-reflexivo-melancolico/SKILL.md) | [produccion-audiovisual](skills/produccion-audiovisual/SKILL.md) |
+| «Como Dune», ensayo serio cinematográfico | [pi-ensayo-cinematografico](skills/pi-ensayo-cinematografico/SKILL.md) | La misma producción común |
+| Sólo mezcla, color, subtítulos, render o corrección | Conservar el estilo vigente del proyecto | produccion-audiovisual |
+| «Como el café», Wikimedia Vertical | [ensayo-documental-vertical original](SKILL.md) | Conservar su flujo y herramientas |
 
-El nuevo estilo mantiene Montserrat Black900 real, apertura typewriter a voz, clips variados, escenas nativas Tesseract integradas en movimiento, texto detrás de sujetos mediante máscaras móviles, atmósfera/grano/partículas selectivas, SFX con intención y música subordinada a la locución. No importa las notificaciones ni las tarjetas pastel del café.
+## Qué aporta cada una
 
-## Estilo cinematográfico aprobado
+- **Reflexivo/melancólico:** continuidad del argumento, detalles humanos, presencia/ausencia/recuerdo, ritmo e intimidad; arco musical y silencios. No convierte mariachi, velas, duelo o Super8 en requisitos universales.
+- **Producción:** montaje, máscaras, cámara, color, mezcla, SFX, dependencias, render incremental, recuperación y QA. No impone emoción, paleta, fuente o formato. Usa las skills HyperFrames/Tesseract/Earshot disponibles; no las instala ni conecta proveedores.
+- **Dune:** preserva el tratamiento aprobado el31/oct/2026 y sus [referencias](skills/pi-ensayo-cinematografico/references/DUNE-V4-APROBADO.json), [recetas visuales](skills/pi-ensayo-cinematografico/references/RECETAS-VISUALES.md), [audio](skills/pi-ensayo-cinematografico/references/RECETAS-AUDIO.md) y [archivo](skills/pi-ensayo-cinematografico/references/ARCHIVO-Y-DEPENDENCIAS.md). El [código seleccionado](examples/dune-v4/README.md) y las recetas históricas son casos, no cuotas para otros géneros.
 
-- [Dirección y flujo](skills/pi-ensayo-cinematografico/references/DIRECCION-Y-FLUJO.md): guion, tesis, storyboard, coordinación Codex/Claude y decisiones humanas.
-- [Recetas visuales](skills/pi-ensayo-cinematografico/references/RECETAS-VISUALES.md): tipografía, oclusión, profundidad, texturas y partículas.
-- [Recetas de audio](skills/pi-ensayo-cinematografico/references/RECETAS-AUDIO.md): voz única, muestra musical aprobada real, continuación/crossfade, ducking y efectos.
-- [Render y recuperación](skills/pi-ensayo-cinematografico/references/RENDER-Y-RECUPERACION.md): segmentación, raíz ligera, mezcla aparte y límites comprobados.
-- [QA y aceptación](skills/pi-ensayo-cinematografico/references/QA-Y-ACEPTACION.md): revisión real del MP4 y límites de la referencia.
-- [Manifiesto aprobado](skills/pi-ensayo-cinematografico/references/DUNE-V4-APROBADO.json), [archivo/dependencias](skills/pi-ensayo-cinematografico/references/ARCHIVO-Y-DEPENDENCIAS.md), [brief reutilizable](skills/pi-ensayo-cinematografico/assets/brief.json) y [código real seleccionado](examples/dune-v4/README.md).
+La dirección de Día de Muertos conserva el aprendizaje y sus límites en una referencia de pieza, sin distribuir la película, voz, música, capturas humanas o conversaciones privadas. Los cambios técnicos por capa se mantienen una sola vez en producción.
 
-### Instalar la nueva skill
+## Instalar o actualizar para Codex y Claude
 
-Con Python3, desde el clon:
+Python3, desde el clon:
 
 ```powershell
-# Instalación por proyecto para ambos agentes:
+# Instalación por proyecto: crea las tres carpetas hermanas.
 python scripts/install_style.py
 
-# O instalación a nivel usuario, con los perfiles existentes:
-python scripts/install_style.py --target "$env:USERPROFILE/.codex/skills/pi-ensayo-cinematografico" --target "$env:USERPROFILE/.claude/skills/pi-ensayo-cinematografico" --target "$env:USERPROFILE/.claude-cliente/skills/pi-ensayo-cinematografico"
+# Perfiles de usuario YA existentes. No crea ni autentica cuentas.
+python scripts/install_style.py --skills-root "$env:USERPROFILE/.codex/skills" --skills-root "$env:USERPROFILE/.claude/skills" --skills-root "$env:USERPROFILE/.claude-cliente/skills" --update
 ```
 
-El script conserva otras skills y rehúsa sobrescribir archivos divergentes; `--update` respalda los cambios previos de esta skill antes de reemplazarlos. No crea perfiles ni cambia autenticación/modelos. Para macOS/Linux, usar `--target ~/.codex/skills/pi-ensayo-cinematografico --target ~/.claude/skills/pi-ensayo-cinematografico`. La ruta Cliente sólo aplica si ya existe ese perfil.
+La ruta Cliente sólo corresponde si ese perfil ya existe. En macOS/Linux usar los roots equivalentes existentes. `--update` conserva un respaldo por hash antes de reemplazar un archivo divergente; sin esa opción se detiene ante conflictos antes de copiar a ningún destino. Extras y otras skills no se borran. `--dry-run` comprueba los destinos sin escribir.
 
-Montserrat Black900 y su OFL se incluyen con la skill en `assets/fonts/`; copiar ambos juntos al proyecto. Los medios y bancos particulares se resuelven por manifiesto, no por una descarga de película.
-
-Invocar en Codex `$pi-ensayo-cinematografico` o en Claude `/pi-ensayo-cinematografico`. Si el catálogo aún no refresca, pedir leer directamente su SKILL.md.
+Los `--target .../pi-ensayo-cinematografico` históricos siguen funcionando e instalan las dependencias hermanas. Copiar sólo un SKILL.md rompe referencias y no es una instalación completa. Tras actualizar, la siguiente tarea debe leer la nueva entrada; una sesión vieja no demuestra por sí sola que adoptó el cambio.
 
 ```text
-Haz este ensayo serio con pi-ensayo-cinematografico, como Dune v4 aprobado.
-Expediente: [ruta]. Guion: [ruta]. Voz aprobada: [ruta y hash].
-Conserva su gramática Tesseract + HyperFrames, Montserrat Black y diseño
-sonoro cinematográfico; adapta las metáforas y música al tema.
-Reutiliza medios aprobados y las autorizaciones de esta pieza.
+Usa pi-ensayo-reflexivo-melancolico para la dirección de este ensayo.
+Usa produccion-audiovisual para ejecutarlo y verificarlo con HyperFrames/Tesseract.
+Expediente: [ruta]. Guion y voz aprobados: [rutas y hashes].
+Conserva el brief, las herramientas y las autorizaciones existentes.
 ```
 
-### Verificar y archivar
+Para Dune, cambiar sólo la skill de estilo del ejemplo. Para otro género, usar su dirección y la misma producción; ninguna de estas invocaciones publica, genera medios pagados, crea agentes o modifica cuentas/modelos.
+
+## Verificar
 
 ```powershell
 python scripts/verify_style.py
-# Verificación de binarios en el equipo original:
-python scripts/verify_style.py --dossier "RUTA/claude-dune-20261030"
-# Congelar código/índice privados en una carpeta NUEVA:
-python scripts/archive_reference.py --dossier "RUTA/claude-dune-20261030" --out "RUTA-PRIVADA-NUEVA"
+python skills/produccion-audiovisual/scripts/plan_invalidacion.py --selftest
+python scripts/test_skill_bundle.py
+# Cotejar una instalación de usuario con los archivos del repo:
+python scripts/verify_style.py --skills-root "$env:USERPROFILE/.claude-cliente/skills"
 ```
 
-`scripts/render_jobs.py PLAN.json` permite ejecutar trabajos locales explícitos con huellas de contenido, control de salida/frames/decode y lock. `--dry-run` calcula huellas sin renderizar. Es una mejora del control de reanudación para piezas futuras; no ejecuta automáticamente el código histórico de Dune. Declarar todas las entradas transitivas (o directorios de assets/compositions sin salidas) y fijar comando/versiones. Las salidas obsoletas se conservan para conciliación; no hay reintento automático.
+La verificación comprueba enlaces, escenarios declarados, instalación y copias; no certifica calidad cinematográfica ni reacción emocional. Los escenarios de modelo están documentados, no ejecutados por estos tests. Para comprobar el máster Dune local: `python scripts/verify_style.py --dossier RUTA`.
 
-El repo público no incorpora película, soundtrack ajeno, voz, credenciales ni transcripciones de sesiones. Los medios aprobados se conservan en el expediente local y sus hashes permiten comprobarlos. La música de Dune es original generada con ElevenLabs; las referencias se analizaron localmente para describir carácter, sin subirlas como audio-conditioning. Repetir un prompt no garantiza el mismo audio: la reproducción exacta usa los archivos aceptados.
+`scripts/render_jobs.py` conserva huellas y control de salida/frames/decode de trabajos locales explícitos. Declarar dependencias transitivas, comandos y versiones. Una salida incierta se concilia; no se relanza por rutina. Cambiar sólo audio conserva video, cambiar un efecto procesa sus ventanas y uniones, y una nueva voz invalida lo anclado a su reloj.
 
-Las recetas documentan el resultado aprobado y sus límites técnicos. No prometen que un video nuevo se apruebe sin revisión ni que una instalación genere automáticamente el video. No se asigna una licencia nueva a recursos ajenos.
+Montserrat Black y OFL acompañan las dos skills de estilo PI; producción no fija tipografía universal. No se incluyeron bancos privados, películas, soundtrack ajeno, credenciales o historiales. Las fuentes mantienen sus licencias; repetir un prompt no reproduce los audios aceptados.
 
 ## Estilo café original
 

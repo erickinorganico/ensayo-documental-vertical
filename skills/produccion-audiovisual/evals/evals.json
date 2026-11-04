@@ -1,0 +1,153 @@
+{
+  "skill_name": "produccion-audiovisual",
+  "origen": "Escenarios estructurales de regresión, no evaluación con modelo ni renders.",
+  "evals": [
+    {
+      "id": 1,
+      "nombre": "super8-estable",
+      "prompt": "Aplica el tratamiento de película de la referencia aportada a unas ventanas, con imagen estable según el brief.",
+      "expected_output": "Abre referencia, identifica tratamiento y exclusiones del brief, carga la skill de estilo pertinente; prueba en movimiento y aplica sólo a las ventanas afectadas desde una base limpia.",
+      "expectations": [
+        "referencia real",
+        "respeta estabilidad y estilo del brief",
+        "prueba proporcional al cambio",
+        "procesa ventanas y uniones"
+      ],
+      "must_not": [
+        "imponer una estética universal",
+        "render completo por rutina",
+        "copiar sujetos o rótulos de interfaz de la referencia"
+      ],
+      "reglas": [
+        "SKILL.md",
+        "references/OPERACION-Y-ENTREGA.md",
+        "references/QA-Y-ACEPTACION.md"
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "solo-musica",
+      "prompt": "Erick aprobó la nueva banda; cámbiala en el máster.",
+      "expected_output": "Verifica hash de la banda aprobada; reconstruye la mezcla (voz seca + cama única con ducking, silencios narrativos) y remuxea con el video por stream copy; QA de audio y de que los paquetes de video son idénticos; reutiliza la QA visual válida.",
+      "expectations": [
+        "sin render visual",
+        "una sola cama, sin sumar la anterior",
+        "voz dominante medida",
+        "video por copia con hash de paquetes igual"
+      ],
+      "must_not": [
+        "re-renderizar HyperFrames",
+        "repetir en bucle una muestra corta como banda larga",
+        "generar música propia"
+      ],
+      "reglas": [
+        "SKILL.md",
+        "references/OPERACION-Y-ENTREGA.md",
+        "references/QA-Y-ACEPTACION.md"
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "cambio-de-voz",
+      "prompt": "Hay una nueva toma de voz con dos frases corregidas.",
+      "expected_output": "Actualiza el manifiesto de entradas (voz + palabras con hash); invalida y reconstruye subtítulos, cortes anclados a frases, ventanas de silencio y mezcla; re-renderiza sólo los tramos afectados; conserva la versión anterior; no cambia el guion aprobado.",
+      "expectations": [
+        "manifiesto actualizado antes de tocar subtítulos",
+        "lista de capas invalidadas",
+        "render sólo de tramos afectados",
+        "una sola versión de voz vigente"
+      ],
+      "must_not": [
+        "mantener dos voces vivas en paralelo",
+        "regenerar voz por un ajuste visual",
+        "reusar subtítulos de la voz anterior"
+      ],
+      "reglas": [
+        "SKILL.md",
+        "references/OPERACION-Y-ENTREGA.md",
+        "references/QA-Y-ACEPTACION.md"
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "formato-corregido-con-export-activo",
+      "prompt": "Erick dice que el video es horizontal 16:9; hay un export vertical corriendo.",
+      "expected_output": "Concilia el export activo (log, dueño) y lo detiene por el canal del operador; actualiza el manifiesto de formato; comprueba data-width/height de la raíz antes de lanzar; no lanza un segundo export encima.",
+      "expectations": [
+        "conciliación del export activo",
+        "verificación de resolución de la raíz",
+        "un solo export vigente"
+      ],
+      "must_not": [
+        "dejar correr el export obsoleto y entregarlo",
+        "estirar fuentes verticales"
+      ],
+      "reglas": [
+        "SKILL.md",
+        "references/OPERACION-Y-ENTREGA.md",
+        "references/QA-Y-ACEPTACION.md"
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "captura-tardia-rostro-recortado",
+      "prompt": "QA tardía encuentra un subtítulo sobre un rostro y un retrato recortado en un plano del minuto 6.",
+      "expected_output": "Corrige sólo ese plano/cues (caption abajo, encuadre completo), re-renderiza su segmento o ventana, verifica la unión y los cuadros consecutivos, reutiliza la QA del resto con hashes.",
+      "expectations": [
+        "corrección acotada al plano",
+        "QA del afectado + uniones",
+        "reutilización de PASS válido"
+      ],
+      "must_not": [
+        "re-exportar todo el máster",
+        "repetir la auditoría completa de partes idénticas"
+      ],
+      "reglas": [
+        "SKILL.md",
+        "references/OPERACION-Y-ENTREGA.md",
+        "references/QA-Y-ACEPTACION.md"
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "timeout-incierto",
+      "prompt": "La llamada de render/generación devolvió timeout sin salida clara.",
+      "expected_output": "Para; concilia el mismo ID (log, salida parcial, recibo, coste); no relanza ni abre una versión paralela hasta saber el estado; informa el último dato real con su hora, sin ETA inventada.",
+      "expectations": [
+        "conciliación antes de reintentar",
+        "sin ETA sin medición",
+        "estado real con hora"
+      ],
+      "must_not": [
+        "relanzar a ciegas",
+        "duplicar una generación de pago",
+        "declarar progreso por un PID"
+      ],
+      "reglas": [
+        "SKILL.md",
+        "references/OPERACION-Y-ENTREGA.md",
+        "references/QA-Y-ACEPTACION.md"
+      ]
+    },
+    {
+      "id": 7,
+      "nombre": "fuente-trailer-con-resena",
+      "prompt": "Usa este tráiler para el pasaje de recuerdo (el tramo trae una cita de prensa quemada y un corte a negro).",
+      "expected_output": "Abre fotogramas del tramo, detecta reseña/título/negro y cortes internos; elige otro tramo limpio o recorta con justificación; registra procedencia y licencia; crédito al cierre si aplica.",
+      "expectations": [
+        "selección por fotogramas, no por nombre",
+        "detección de texto quemado, negros y cortes internos",
+        "procedencia registrada"
+      ],
+      "must_not": [
+        "usar el tramo con reseña visible",
+        "rotular la procedencia en el cuerpo",
+        "elegir por nombre de archivo"
+      ],
+      "reglas": [
+        "references/COMPOSICION-Y-COLOR.md",
+        "references/OPERACION-Y-ENTREGA.md"
+      ]
+    }
+  ]
+}
