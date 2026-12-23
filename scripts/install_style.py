@@ -9,7 +9,8 @@ import argparse, hashlib, shutil, json
 from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 NAMES = ("produccion-audiovisual", "pi-ensayo-reflexivo-melancolico", "pi-ensayo-cinematografico",
-         "gancho-texto-apilado", "subtitulos-inversos-palabra")
+         "gancho-texto-apilado", "subtitulos-inversos-palabra",
+         "vhs-filtros-analogicos")
 SOURCE = REPO / "skills/pi-ensayo-cinematografico"
 
 def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()

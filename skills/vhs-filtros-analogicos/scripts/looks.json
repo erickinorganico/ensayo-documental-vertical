@@ -1,0 +1,52 @@
+{
+ "enlace": {
+  "uso": "La receta exacta del enlace, sin tocar: cámara pegada al vidrio, la imagen se vuelve puntos de fósforo. Solo para insertos de textura.",
+  "look": "#A08+A13+E03+D04+C08+C09+C10",
+  "luz": 1
+ },
+ "pi-gancho": {
+  "uso": "La receta del enlace alejada del vidrio: se leen las caras y el texto.",
+  "look": "#A08+A13+E03+D04+C08+C09+C10?A08.snow=0.1&A13.tape=0.6&A13.track=0.15&E03.closer=0&E03.depth=0.6&C08.grain=0.7&C08.dust=0.7&C08.sheet=0.4&C08.vignette=0.4&C08.flicker=0.3&C09.rough=0.35&C10.amount=0.6",
+  "luz": 1.25
+ },
+ "pi-cuerpo": {
+  "uso": "Textura continua y suave para tramos largos con subtítulos.",
+  "look": "#A08+A13+E03+D04+C08+C09+C10?A08.snow=0.05&A13.tape=0.35&A13.track=0&A13.step=3&E03.closer=0&E03.depth=0.3&D04.amount=0.6&C08.grain=0.5&C08.dust=0.5&C08.sheet=0.25&C08.vignette=0.3&C08.flicker=0.2&C09.rough=0.2&C10.amount=0.5",
+  "luz": 1.25
+ },
+ "pi-celuloide": {
+  "uso": "Sin cinta ni tele: grano, rayones y fugas cálidas sobre la imagen. Recuerdo, melancolía.",
+  "look": "#A13+D04+C08+C09+C10?A13.tape=0&A13.track=0&D04.amount=0.6&C08.grain=0.9&C08.flicker=0.5&C09.rough=0.6&C10.amount=0.7",
+  "luz": 1.1
+ },
+ "pi-fosforo": {
+  "uso": "Acercamiento a los puntos de la tele con la imagen todavía reconocible. Caras, ojos, una palabra.",
+  "look": "#A08+A13+E03+D04+C08+C09+C10?A08.snow=0.12&A13.tape=0.6&A13.track=0.15&E03.closer=0.18&E03.depth=1&C08.grain=0.6&C08.dust=0.6&C08.sheet=0.4&C08.vignette=0.35&C09.rough=0.3&C10.amount=0.6",
+  "luz": 1.9
+ },
+ "pi-quiebre": {
+  "uso": "Cinta que ya no agarra: golpe de 1 a 2 segundos en el dato duro o el giro.",
+  "look": "#A08+A13+E03+D04+C08+C09+C10?A08.snow=0.35&A13.tape=1&A13.track=0.85&A13.step=1&E03.closer=0&E03.depth=1&D04.amount=1.5&C08.grain=1.2&C08.sheet=1&C08.vignette=0.45&C09.rough=0.9",
+  "luz": 1.2
+ },
+ "monitor-ambar": {
+  "uso": "Computadora vieja: tecnología, IA, datos (cambia amber por green).",
+  "look": "#E05+D09+C08?E05.colour=amber&E05.closer=0&C08.grain=0.5&C08.sheet=0.2&C08.vignette=0.35",
+  "luz": 1.2
+ },
+ "blanco-y-negro": {
+  "uso": "Blanco y negro duro con grano: manifiesto, cita fuerte. El texto rojo casi desaparece: usar blanco.",
+  "look": "#D10+B03+C08?C08.grain=0.8&C08.sheet=0.4&C08.vignette=0.35",
+  "luz": 1.1
+ },
+ "senal-debil": {
+  "uso": "Señal lejana con nieve y eco: soledad, distancia.",
+  "look": "#A08+A09+E04+D05?A08.snow=0.25&A09.ghost=0.2&E04.closer=0",
+  "luz": 1.2
+ },
+ "apagar-encender": {
+  "uso": "La tele se apaga y enciende en la toma siguiente: cambio de capítulo.",
+  "look": "#A13+D07+C08?A13.tape=0.4&A13.track=0&C08.grain=0.5&C08.sheet=0.25&C08.vignette=0.35",
+  "luz": 1.2
+ }
+}

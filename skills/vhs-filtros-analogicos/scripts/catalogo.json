@@ -1,0 +1,1712 @@
+[
+ {
+  "id": "A01",
+  "f": "A01",
+  "g": "Señal y cinta",
+  "n": "Borrón lateral",
+  "v": "",
+  "d": "Los bordes se corren de lado, como señal sin ancho de banda",
+  "look": "#A01",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A02",
+  "f": "A02",
+  "g": "Señal y cinta",
+  "n": "Color atrasado",
+  "v": "",
+  "d": "Rojo y azul se despegan de los bordes",
+  "look": "#A02",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A02-2",
+  "f": "A02",
+  "g": "Señal y cinta",
+  "n": "Color atrasado",
+  "v": "fuerte",
+  "d": "Rojo y azul se despegan de los bordes",
+  "look": "#A02?chroma=14",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A03",
+  "f": "A03",
+  "g": "Señal y cinta",
+  "n": "Líneas temblando",
+  "v": "",
+  "d": "Cada línea empieza un poco antes o después",
+  "look": "#A03",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A04",
+  "f": "A04",
+  "g": "Señal y cinta",
+  "n": "Desgarre",
+  "v": "",
+  "d": "Bandas que se sueltan y se van de lado con ruido",
+  "look": "#A04",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A05",
+  "f": "A05",
+  "g": "Señal y cinta",
+  "n": "Imagen rodando",
+  "v": "",
+  "d": "La tele pierde el vertical y la imagen da vueltas",
+  "look": "#A05",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "A06",
+  "f": "A06",
+  "g": "Señal y cinta",
+  "n": "Gancho arriba",
+  "v": "",
+  "d": "Las líneas de arriba se doblan",
+  "look": "#A06",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A07",
+  "f": "A07",
+  "g": "Señal y cinta",
+  "n": "Estática",
+  "v": "",
+  "d": "Ruido de canal vacío encima de la imagen",
+  "look": "#A07",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A08",
+  "f": "A08",
+  "g": "Señal y cinta",
+  "n": "Nieve",
+  "v": "",
+  "d": "Grano fino de señal lejana",
+  "look": "#A08",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A09",
+  "f": "A09",
+  "g": "Señal y cinta",
+  "n": "Fantasma",
+  "v": "",
+  "d": "Segunda imagen débil a la derecha",
+  "look": "#A09",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A10",
+  "f": "A10",
+  "g": "Señal y cinta",
+  "n": "Vaivén",
+  "v": "",
+  "d": "La imagen ondula de lado a lado",
+  "look": "#A10",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A11",
+  "f": "A11",
+  "g": "Señal y cinta",
+  "n": "Imagen inclinada",
+  "v": "",
+  "d": "Pierde el horizontal: se inclina y da la vuelta",
+  "look": "#A11",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A12",
+  "f": "A12",
+  "g": "Señal y cinta",
+  "n": "Desimantar",
+  "v": "",
+  "d": "Manchas de color falso que nadan y se asientan",
+  "look": "#A12",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A13",
+  "f": "A13",
+  "g": "Señal y cinta",
+  "n": "Cinta VHS",
+  "v": "",
+  "d": "Cinta gastada completa: ondas, color corrido, banda rota",
+  "look": "#A13",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "A13-2",
+  "f": "A13",
+  "g": "Señal y cinta",
+  "n": "Cinta VHS",
+  "v": "casi perdida",
+  "d": "Cinta gastada completa: ondas, color corrido, banda rota",
+  "look": "#A13?tape=1&track=0.9&step=1",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A13-3",
+  "f": "A13",
+  "g": "Señal y cinta",
+  "n": "Cinta VHS",
+  "v": "tubo completo",
+  "d": "Cinta gastada completa: ondas, color corrido, banda rota",
+  "look": "#A13?view=whole&track=0.2",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "A14",
+  "f": "A14",
+  "g": "Señal y cinta",
+  "n": "Encendido",
+  "v": "",
+  "d": "Un punto se abre en línea y luego en imagen",
+  "look": "#A14",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A15",
+  "f": "A15",
+  "g": "Señal y cinta",
+  "n": "Trama de computadora",
+  "v": "",
+  "d": "Pocos niveles y patrón de puntos",
+  "look": "#A15",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A15-2",
+  "f": "A15",
+  "g": "Señal y cinta",
+  "n": "Trama de computadora",
+  "v": "hielo",
+  "d": "Pocos niveles y patrón de puntos",
+  "look": "#A15?tint=ice",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A15-3",
+  "f": "A15",
+  "g": "Señal y cinta",
+  "n": "Trama de computadora",
+  "v": "naranja",
+  "d": "Pocos niveles y patrón de puntos",
+  "look": "#A15?tint=orange",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "A15-4",
+  "f": "A15",
+  "g": "Señal y cinta",
+  "n": "Trama de computadora",
+  "v": "blanco",
+  "d": "Pocos niveles y patrón de puntos",
+  "look": "#A15?tint=white",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A16",
+  "f": "A16",
+  "g": "Señal y cinta",
+  "n": "Glitch digital",
+  "v": "",
+  "d": "Rebanadas y bloques fuera de lugar todo el tiempo",
+  "look": "#A16",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "A16-2",
+  "f": "A16",
+  "g": "Señal y cinta",
+  "n": "Glitch digital",
+  "v": "fuerte",
+  "d": "Rebanadas y bloques fuera de lugar todo el tiempo",
+  "look": "#A16?glitch=0.9&step=1",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A17",
+  "f": "A17",
+  "g": "Señal y cinta",
+  "n": "Pantalla sin señal",
+  "v": "",
+  "d": "El gris de la tele levanta los negros",
+  "look": "#A17",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "A18",
+  "f": "A18",
+  "g": "Señal y cinta",
+  "n": "Imagen repetida",
+  "v": "",
+  "d": "La toma se multiplica en un muro",
+  "look": "#A18?across=5&down=5",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "B01",
+  "f": "B01",
+  "g": "Tratamientos",
+  "n": "Puntos de imprenta",
+  "v": "",
+  "d": "Medio tono en blanco y negro",
+  "look": "#B01",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "B01-2",
+  "f": "B01",
+  "g": "Tratamientos",
+  "n": "Puntos de imprenta",
+  "v": "punto grande",
+  "d": "Medio tono en blanco y negro",
+  "look": "#B01?dot=28",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B02",
+  "f": "B02",
+  "g": "Tratamientos",
+  "n": "Blanco y negro puro",
+  "v": "",
+  "d": "Contraste total, sin grises",
+  "look": "#B02",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B03",
+  "f": "B03",
+  "g": "Tratamientos",
+  "n": "Blanco y negro con grano",
+  "v": "",
+  "d": "El grano se come los bordes",
+  "look": "#B03",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "B04",
+  "f": "B04",
+  "g": "Tratamientos",
+  "n": "Bloques térmicos",
+  "v": "",
+  "d": "Lectura de calor en celdas",
+  "look": "#B04",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B05",
+  "f": "B05",
+  "g": "Tratamientos",
+  "n": "Copia VHS",
+  "v": "",
+  "d": "Copia de copia, con franjas de color",
+  "look": "#B05",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B06",
+  "f": "B06",
+  "g": "Tratamientos",
+  "n": "Monitor en perspectiva",
+  "v": "",
+  "d": "Un monitor viejo filmado de lado",
+  "look": "#B06",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B07",
+  "f": "B07",
+  "g": "Tratamientos",
+  "n": "Puntos en el tubo",
+  "v": "",
+  "d": "Medio tono azulado que brilla",
+  "look": "#B07",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "B07-2",
+  "f": "B07",
+  "g": "Tratamientos",
+  "n": "Puntos en el tubo",
+  "v": "punto grande",
+  "d": "Medio tono azulado que brilla",
+  "look": "#B07?cell=24",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B08",
+  "f": "B08",
+  "g": "Tratamientos",
+  "n": "Mosaico",
+  "v": "",
+  "d": "Losetas altas en grises",
+  "look": "#B08",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B09",
+  "f": "B09",
+  "g": "Tratamientos",
+  "n": "Cámara térmica",
+  "v": "",
+  "d": "De azul a rojo según la luz",
+  "look": "#B09",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "B09-2",
+  "f": "B09",
+  "g": "Tratamientos",
+  "n": "Cámara térmica",
+  "v": "invertida",
+  "d": "De azul a rojo según la luz",
+  "look": "#B09?negative=true",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B10",
+  "f": "B10",
+  "g": "Tratamientos",
+  "n": "Umbral duro",
+  "v": "",
+  "d": "Blanco y negro azulado, brilla",
+  "look": "#B10",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B10-2",
+  "f": "B10",
+  "g": "Tratamientos",
+  "n": "Umbral duro",
+  "v": "negativo",
+  "d": "Blanco y negro azulado, brilla",
+  "look": "#B10?negative=true",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B11",
+  "f": "B11",
+  "g": "Tratamientos",
+  "n": "Saturación",
+  "v": "al doble",
+  "d": "Más o menos color en el tubo",
+  "look": "#B11?sat=2",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B11-2",
+  "f": "B11",
+  "g": "Tratamientos",
+  "n": "Saturación",
+  "v": "sin color",
+  "d": "Más o menos color en el tubo",
+  "look": "#B11?sat=0",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B12",
+  "f": "B12",
+  "g": "Tratamientos",
+  "n": "Líneas en relieve",
+  "v": "",
+  "d": "La luz de la imagen dobla un tejido de líneas",
+  "look": "#B12",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "B13",
+  "f": "B13",
+  "g": "Tratamientos",
+  "n": "Colorizador",
+  "v": "",
+  "d": "Colores que giran y bordes en relieve",
+  "look": "#B13",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "B13-2",
+  "f": "B13",
+  "g": "Tratamientos",
+  "n": "Colorizador",
+  "v": "rueda 1",
+  "d": "Colores que giran y bordes en relieve",
+  "look": "#B13?wheel=1",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B13-3",
+  "f": "B13",
+  "g": "Tratamientos",
+  "n": "Colorizador",
+  "v": "rueda 2",
+  "d": "Colores que giran y bordes en relieve",
+  "look": "#B13?wheel=2",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B13-4",
+  "f": "B13",
+  "g": "Tratamientos",
+  "n": "Colorizador",
+  "v": "rueda 3",
+  "d": "Colores que giran y bordes en relieve",
+  "look": "#B13?wheel=3",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B14",
+  "f": "B14",
+  "g": "Tratamientos",
+  "n": "Cadena sobrecargada",
+  "v": "",
+  "d": "Estudio llevado al límite, cambia de estado",
+  "look": "#B14",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B14-2",
+  "f": "B14",
+  "g": "Tratamientos",
+  "n": "Cadena sobrecargada",
+  "v": "rosa",
+  "d": "Estudio llevado al límite, cambia de estado",
+  "look": "#B14?state=pinklit",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "B14-3",
+  "f": "B14",
+  "g": "Tratamientos",
+  "n": "Cadena sobrecargada",
+  "v": "azul negativo",
+  "d": "Estudio llevado al límite, cambia de estado",
+  "look": "#B14?state=blueneg",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "B14-4",
+  "f": "B14",
+  "g": "Tratamientos",
+  "n": "Cadena sobrecargada",
+  "v": "oscuro",
+  "d": "Estudio llevado al límite, cambia de estado",
+  "look": "#B14?state=darklit",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B14-5",
+  "f": "B14",
+  "g": "Tratamientos",
+  "n": "Cadena sobrecargada",
+  "v": "filas",
+  "d": "Estudio llevado al límite, cambia de estado",
+  "look": "#B14?state=rows",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B15",
+  "f": "B15",
+  "g": "Tratamientos",
+  "n": "Punteado",
+  "v": "",
+  "d": "La imagen hecha de puntos al azar",
+  "look": "#B15",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B15-2",
+  "f": "B15",
+  "g": "Tratamientos",
+  "n": "Punteado",
+  "v": "grano grande",
+  "d": "La imagen hecha de puntos al azar",
+  "look": "#B15?grain=9",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B16",
+  "f": "B16",
+  "g": "Tratamientos",
+  "n": "Bandas de color",
+  "v": "",
+  "d": "La cinta pierde el color por bandas",
+  "look": "#B16",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "B17",
+  "f": "B17",
+  "g": "Tratamientos",
+  "n": "Cinta que se resbala",
+  "v": "",
+  "d": "Se rompe en ruido y se vuelve a acomodar",
+  "look": "#B17?every=2",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C01",
+  "f": "C01",
+  "g": "Lente y película",
+  "n": "RGB separado",
+  "v": "",
+  "d": "Rojo, verde y azul a distinto tamaño",
+  "look": "#C01",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C01-2",
+  "f": "C01",
+  "g": "Lente y película",
+  "n": "RGB separado",
+  "v": "fuerte",
+  "d": "Rojo, verde y azul a distinto tamaño",
+  "look": "#C01?aberration=0.03",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C02",
+  "f": "C02",
+  "g": "Lente y película",
+  "n": "Aberración de vidrio",
+  "v": "",
+  "d": "Arcoíris hacia las orillas",
+  "look": "#C02",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C02-2",
+  "f": "C02",
+  "g": "Lente y película",
+  "n": "Aberración de vidrio",
+  "v": "fuerte",
+  "d": "Arcoíris hacia las orillas",
+  "look": "#C02?ca=80",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "C03",
+  "f": "C03",
+  "g": "Lente y película",
+  "n": "Acabado de lente",
+  "v": "",
+  "d": "Curva, viñeta y grano",
+  "look": "#C03",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C04",
+  "f": "C04",
+  "g": "Lente y película",
+  "n": "Vidrio desenfocado",
+  "v": "",
+  "d": "Cámara de lado, solo una franja nítida",
+  "look": "#C04",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C05",
+  "f": "C05",
+  "g": "Lente y película",
+  "n": "Resplandor",
+  "v": "",
+  "d": "Las luces se desbordan",
+  "look": "#C05",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C06",
+  "f": "C06",
+  "g": "Lente y película",
+  "n": "Bandas cortadas",
+  "v": "",
+  "d": "El cuadro en franjas gruesas movidas",
+  "look": "#C06",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C07",
+  "f": "C07",
+  "g": "Lente y película",
+  "n": "Grano y neblina",
+  "v": "",
+  "d": "Superficie gastada con bruma",
+  "look": "#C07",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C08",
+  "f": "C08",
+  "g": "Lente y película",
+  "n": "Grano y rayones",
+  "v": "",
+  "d": "Película usada, con parpadeo",
+  "look": "#C08",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "C09",
+  "f": "C09",
+  "g": "Lente y película",
+  "n": "Copia maltratada",
+  "v": "",
+  "d": "Rayones claros y oscuros",
+  "look": "#C09",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "C10",
+  "f": "C10",
+  "g": "Lente y película",
+  "n": "Fuga de luz",
+  "v": "",
+  "d": "Luz naranja que entra por una orilla",
+  "look": "#C10",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "C10-2",
+  "f": "C10",
+  "g": "Lente y película",
+  "n": "Fuga de luz",
+  "v": "fija",
+  "d": "Luz naranja que entra por una orilla",
+  "look": "#C10?rhythm=held",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "C11",
+  "f": "C11",
+  "g": "Lente y película",
+  "n": "Aberración de cámara",
+  "v": "",
+  "d": "Colores separados en las esquinas",
+  "look": "#C11",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "D01",
+  "f": "D01",
+  "g": "Transiciones",
+  "n": "Atravesar",
+  "v": "",
+  "d": "La cámara cruza la imagen hacia la siguiente",
+  "look": "#D01",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "D02",
+  "f": "D02",
+  "g": "Transiciones",
+  "n": "Barrido",
+  "v": "",
+  "d": "Tirón rápido de una toma a otra",
+  "look": "#D02",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "D02-2",
+  "f": "D02",
+  "g": "Transiciones",
+  "n": "Barrido",
+  "v": "hacia arriba",
+  "d": "Tirón rápido de una toma a otra",
+  "look": "#D02?dir=up",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "D03",
+  "f": "D03",
+  "g": "Transiciones",
+  "n": "Pintura arrastrada",
+  "v": "",
+  "d": "La toma nueva arrastra colores",
+  "look": "#D03",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "D03-2",
+  "f": "D03",
+  "g": "Transiciones",
+  "n": "Pintura arrastrada",
+  "v": "hacia la derecha",
+  "d": "La toma nueva arrastra colores",
+  "look": "#D03?dir=right",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "D04",
+  "f": "D04",
+  "g": "Transiciones",
+  "n": "Glitch",
+  "v": "",
+  "d": "Bloques que pasan de una toma a otra",
+  "look": "#D04",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "D04-2",
+  "f": "D04",
+  "g": "Transiciones",
+  "n": "Glitch",
+  "v": "largo",
+  "d": "Bloques que pasan de una toma a otra",
+  "look": "#D04?slow=2.5&amount=1.4",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "D05",
+  "f": "D05",
+  "g": "Transiciones",
+  "n": "Rodada",
+  "v": "",
+  "d": "La tele rueda hasta la siguiente toma",
+  "look": "#D05",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "D06",
+  "f": "D06",
+  "g": "Transiciones",
+  "n": "Reescritura",
+  "v": "",
+  "d": "La toma nueva se escribe línea por línea",
+  "look": "#D06",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "D06-2",
+  "f": "D06",
+  "g": "Transiciones",
+  "n": "Reescritura",
+  "v": "lenta",
+  "d": "La toma nueva se escribe línea por línea",
+  "look": "#D06?slow=2",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "D07",
+  "f": "D07",
+  "g": "Transiciones",
+  "n": "Apagar y encender",
+  "v": "",
+  "d": "Se cierra en una línea y abre la otra",
+  "look": "#D07",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "D08",
+  "f": "D08",
+  "g": "Transiciones",
+  "n": "Anillo de vidrio",
+  "v": "",
+  "d": "Una onda dobla la imagen desde el centro",
+  "look": "#D08?strength=0.06",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "D09",
+  "f": "D09",
+  "g": "Transiciones",
+  "n": "Cambio de canal",
+  "v": "",
+  "d": "Corte con estática",
+  "look": "#D09",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "D10",
+  "f": "D10",
+  "g": "Transiciones",
+  "n": "Corte de cinta",
+  "v": "",
+  "d": "La cinta se pierde y encuentra la otra toma",
+  "look": "#D10",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "E01",
+  "f": "E01",
+  "g": "Tubos y pantallas",
+  "n": "Tele a color",
+  "v": "de lejos",
+  "d": "Puntos finos en ladrillo",
+  "look": "#E01?closer=0",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "E01-2",
+  "f": "E01",
+  "g": "Tubos y pantallas",
+  "n": "Tele a color",
+  "v": "de cerca",
+  "d": "Puntos finos en ladrillo",
+  "look": "#E01?closer=0.25",
+  "luz": 1.7,
+  "mira": [
+   0.55,
+   0.62
+  ],
+  "pi": false
+ },
+ {
+  "id": "E01-3",
+  "f": "E01",
+  "g": "Tubos y pantallas",
+  "n": "Tele a color",
+  "v": "pegado",
+  "d": "Puntos finos en ladrillo",
+  "look": "#E01?closer=0.5",
+  "luz": 2.2,
+  "mira": [
+   0.43,
+   0.575
+  ],
+  "pi": false
+ },
+ {
+  "id": "E02",
+  "f": "E02",
+  "g": "Tubos y pantallas",
+  "n": "Trinitron",
+  "v": "de lejos",
+  "d": "Franjas verticales de color",
+  "look": "#E02?closer=0",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "E02-2",
+  "f": "E02",
+  "g": "Tubos y pantallas",
+  "n": "Trinitron",
+  "v": "de cerca",
+  "d": "Franjas verticales de color",
+  "look": "#E02?closer=0.25",
+  "luz": 1.7,
+  "mira": [
+   0.55,
+   0.62
+  ],
+  "pi": false
+ },
+ {
+  "id": "E02-3",
+  "f": "E02",
+  "g": "Tubos y pantallas",
+  "n": "Trinitron",
+  "v": "pegado",
+  "d": "Franjas verticales de color",
+  "look": "#E02?closer=0.5",
+  "luz": 2.2,
+  "mira": [
+   0.43,
+   0.575
+  ],
+  "pi": false
+ },
+ {
+  "id": "E03",
+  "f": "E03",
+  "g": "Tubos y pantallas",
+  "n": "Tele portátil",
+  "v": "de lejos",
+  "d": "Celdas gordas, pocas líneas",
+  "look": "#E03?closer=0",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "E03-2",
+  "f": "E03",
+  "g": "Tubos y pantallas",
+  "n": "Tele portátil",
+  "v": "de cerca",
+  "d": "Celdas gordas, pocas líneas",
+  "look": "#E03?closer=0.25",
+  "luz": 1.7,
+  "mira": [
+   0.55,
+   0.62
+  ],
+  "pi": true
+ },
+ {
+  "id": "E03-3",
+  "f": "E03",
+  "g": "Tubos y pantallas",
+  "n": "Tele portátil",
+  "v": "pegado",
+  "d": "Celdas gordas, pocas líneas",
+  "look": "#E03?closer=0.5",
+  "luz": 2.2,
+  "mira": [
+   0.43,
+   0.575
+  ],
+  "pi": false
+ },
+ {
+  "id": "E04",
+  "f": "E04",
+  "g": "Tubos y pantallas",
+  "n": "Líneas marcadas",
+  "v": "de lejos",
+  "d": "Líneas horizontales con negro entre ellas",
+  "look": "#E04?closer=0",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "E04-2",
+  "f": "E04",
+  "g": "Tubos y pantallas",
+  "n": "Líneas marcadas",
+  "v": "de cerca",
+  "d": "Líneas horizontales con negro entre ellas",
+  "look": "#E04?closer=0.25",
+  "luz": 1.7,
+  "mira": [
+   0.55,
+   0.62
+  ],
+  "pi": true
+ },
+ {
+  "id": "E04-3",
+  "f": "E04",
+  "g": "Tubos y pantallas",
+  "n": "Líneas marcadas",
+  "v": "pegado",
+  "d": "Líneas horizontales con negro entre ellas",
+  "look": "#E04?closer=0.5",
+  "luz": 2.2,
+  "mira": [
+   0.43,
+   0.575
+  ],
+  "pi": false
+ },
+ {
+  "id": "E05",
+  "f": "E05",
+  "g": "Tubos y pantallas",
+  "n": "Monitor de un color",
+  "v": "verde",
+  "d": "Computadora vieja",
+  "look": "#E05?closer=0",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "E05-2",
+  "f": "E05",
+  "g": "Tubos y pantallas",
+  "n": "Monitor de un color",
+  "v": "ámbar",
+  "d": "Computadora vieja",
+  "look": "#E05?closer=0&colour=amber",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "E05-3",
+  "f": "E05",
+  "g": "Tubos y pantallas",
+  "n": "Monitor de un color",
+  "v": "azulado",
+  "d": "Computadora vieja",
+  "look": "#E05?closer=0&colour=white",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "E05-4",
+  "f": "E05",
+  "g": "Tubos y pantallas",
+  "n": "Monitor de un color",
+  "v": "verde de cerca",
+  "d": "Computadora vieja",
+  "look": "#E05?closer=0.3",
+  "luz": 1.7,
+  "mira": [
+   0.55,
+   0.62
+  ],
+  "pi": false
+ },
+ {
+  "id": "E06",
+  "f": "E06",
+  "g": "Tubos y pantallas",
+  "n": "Obturador",
+  "v": "",
+  "d": "Una franja de luz recorre la pantalla",
+  "look": "#E06",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "E07",
+  "f": "E07",
+  "g": "Tubos y pantallas",
+  "n": "Pantallas en un lugar",
+  "v": "monitores de vigilancia",
+  "d": "Tu video dentro de una foto de un lugar",
+  "look": "#E07",
+  "luz": 1.7,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "E07-2",
+  "f": "E07",
+  "g": "Tubos y pantallas",
+  "n": "Pantallas en un lugar",
+  "v": "aparador de teles",
+  "d": "Tu video dentro de una foto de un lugar",
+  "look": "#E07?place=shop",
+  "luz": 1.7,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "E07-3",
+  "f": "E07",
+  "g": "Tubos y pantallas",
+  "n": "Pantallas en un lugar",
+  "v": "máquina de videojuegos",
+  "d": "Tu video dentro de una foto de un lugar",
+  "look": "#E07?place=arcade",
+  "luz": 1.4,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "E07-4",
+  "f": "E07",
+  "g": "Tubos y pantallas",
+  "n": "Pantallas en un lugar",
+  "v": "osciloscopio",
+  "d": "Tu video dentro de una foto de un lugar",
+  "look": "#E07?place=scope",
+  "luz": 1.4,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "E07-5",
+  "f": "E07",
+  "g": "Tubos y pantallas",
+  "n": "Pantallas en un lugar",
+  "v": "tablero de auto",
+  "d": "Tu video dentro de una foto de un lugar",
+  "look": "#E07?place=dash",
+  "luz": 1.5,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "E08",
+  "f": "E08",
+  "g": "Tubos y pantallas",
+  "n": "Tele que enciende",
+  "v": "",
+  "d": "Arranca con cinta corriendo",
+  "look": "#E08",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "F01",
+  "f": "F01",
+  "g": "Fuera de serie",
+  "n": "Barras térmicas",
+  "v": "",
+  "d": "Columnas de calor, casi abstracto",
+  "look": "#F01",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "F03",
+  "f": "F03",
+  "g": "Fuera de serie",
+  "n": "Capas en profundidad",
+  "v": "",
+  "d": "Planos separados con enfoque que cambia",
+  "look": "#F03",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "F04",
+  "f": "F04",
+  "g": "Fuera de serie",
+  "n": "Tiempo partido",
+  "v": "",
+  "d": "Lo que se mueve sale en naranja y azul",
+  "look": "#F04",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "F05",
+  "f": "F05",
+  "g": "Fuera de serie",
+  "n": "Eco",
+  "v": "",
+  "d": "El movimiento deja estela",
+  "look": "#F05",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "F05-2",
+  "f": "F05",
+  "g": "Fuera de serie",
+  "n": "Eco",
+  "v": "estela larga",
+  "d": "El movimiento deja estela",
+  "look": "#F05?echo=12&echoGap=0.06",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": true
+ },
+ {
+  "id": "F06",
+  "f": "F06",
+  "g": "Fuera de serie",
+  "n": "Rueda deformada",
+  "v": "",
+  "d": "Trae su propia imagen, no usa tu video",
+  "look": "#F06",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "F06-2",
+  "f": "F06",
+  "g": "Fuera de serie",
+  "n": "Rueda deformada",
+  "v": "amarillo",
+  "d": "Trae su propia imagen, no usa tu video",
+  "look": "#F06?field=yellow",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ },
+ {
+  "id": "F06-3",
+  "f": "F06",
+  "g": "Fuera de serie",
+  "n": "Rueda deformada",
+  "v": "azul",
+  "d": "Trae su propia imagen, no usa tu video",
+  "look": "#F06?field=blue",
+  "luz": 1.2,
+  "mira": [
+   0.5,
+   0.5
+  ],
+  "pi": false
+ }
+]

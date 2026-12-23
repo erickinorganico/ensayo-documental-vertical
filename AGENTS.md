@@ -7,6 +7,7 @@ Leer sólo la entrada correspondiente:
 - Ejecución general (montaje, animación, audio, color, render y QA): `skills/produccion-audiovisual/SKILL.md`, con el estilo vigente del encargo.
 - Texto en pantalla al inicio de un vertical (neón blanco, palabra grande transparente): `skills/gancho-texto-apilado/SKILL.md`.
 - Subtítulo de una palabra al centro (neón blanco transparente): `skills/subtitulos-inversos-palabra/SKILL.md`.
+- Filtros analógicos sobre el máster (69 filtros: VHS, tele, glitch en los cortes, película): `skills/vhs-filtros-analogicos/SKILL.md`.
 - Café/Wikimedia Vertical: `SKILL.md` original y `plantillas/`; conservar su flujo.
 
 Instalar las skills hermanas con `scripts/install_style.py`. No copiar una estética de la herramienta por defecto a todos los géneros. Las decisiones concretas de Día de Muertos viven en su referencia de pieza. El café original, SNAPSHOT.json y máster Dune aprobado se conservan sin alterarlos.

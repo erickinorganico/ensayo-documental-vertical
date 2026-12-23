@@ -1,0 +1,60 @@
+{
+ "tramos": [
+  {
+   "de": 0,
+   "a": 1.8,
+   "look": "pi-gancho"
+  },
+  {
+   "de": 1.8,
+   "a": 3.2,
+   "look": "pi-cuerpo"
+  },
+  {
+   "de": 3.2,
+   "a": 4.4,
+   "look": "pi-celuloide"
+  },
+  {
+   "de": 4.4,
+   "a": 6.0,
+   "look": "pi-gancho"
+  },
+  {
+   "de": 6.0,
+   "a": 7.5,
+   "look": "pi-cuerpo"
+  },
+  {
+   "de": 7.5,
+   "a": 8.7,
+   "look": "pi-fosforo",
+   "mira": [
+    0.54,
+    0.55
+   ]
+  },
+  {
+   "de": 8.7,
+   "a": 10.25,
+   "look": "pi-gancho"
+  },
+  {
+   "de": 10.25,
+   "a": 10.7,
+   "look": "pi-quiebre"
+  }
+ ],
+ "cortes": [
+  1.8,
+  3.2,
+  4.4,
+  6.0,
+  7.5,
+  8.7
+ ],
+ "fugas": [
+  3.2,
+  8.7
+ ]
+}
