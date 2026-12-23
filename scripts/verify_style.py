@@ -2,7 +2,7 @@
 import argparse, hashlib, importlib.util, json
 from pathlib import Path
 REPO=Path(__file__).resolve().parents[1]
-NAMES=("produccion-audiovisual","pi-ensayo-reflexivo-melancolico","pi-ensayo-cinematografico")
+NAMES=("produccion-audiovisual","pi-ensayo-reflexivo-melancolico","pi-ensayo-cinematografico","gancho-texto-apilado","subtitulos-inversos-palabra")
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)

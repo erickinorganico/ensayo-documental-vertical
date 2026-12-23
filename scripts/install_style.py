@@ -1,6 +1,6 @@
 """Install the separated audiovisual skill bundle; preserve custom files with backups.
 
---skills-root installs all three sibling skills at an existing agent's skills root.
+--skills-root installs all sibling skills at an existing agent's skills root.
 Legacy --target paths ending in pi-ensayo-cinematografico install the same bundle
 beside that entrypoint so its relative dependencies work. No profiles/auth changed.
 """
@@ -8,7 +8,8 @@ from __future__ import annotations
 import argparse, hashlib, shutil, json
 from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
-NAMES = ("produccion-audiovisual", "pi-ensayo-reflexivo-melancolico", "pi-ensayo-cinematografico")
+NAMES = ("produccion-audiovisual", "pi-ensayo-reflexivo-melancolico", "pi-ensayo-cinematografico",
+         "gancho-texto-apilado", "subtitulos-inversos-palabra")
 SOURCE = REPO / "skills/pi-ensayo-cinematografico"
 
 def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -42,7 +43,7 @@ def install(target: Path, update: bool, source: Path = SOURCE):
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--target",type=Path,action="append",help="Legacy target ending in a known skill name")
-    ap.add_argument("--skills-root",type=Path,action="append",help="Parent directory for the three sibling skills")
+    ap.add_argument("--skills-root",type=Path,action="append",help="Parent directory for the sibling skills")
     ap.add_argument("--update",action="store_true",help="Back up and replace only changed files of these skills")
     ap.add_argument("--dry-run",action="store_true")
     args=ap.parse_args()

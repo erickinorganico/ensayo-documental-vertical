@@ -7,12 +7,15 @@ El estilo decide la intención; la producción realiza y verifica el montaje. El
 | Ensayo íntimo, reflexivo o melancólico | [pi-ensayo-reflexivo-melancolico](skills/pi-ensayo-reflexivo-melancolico/SKILL.md) | [produccion-audiovisual](skills/produccion-audiovisual/SKILL.md) |
 | «Como Dune», ensayo serio cinematográfico | [pi-ensayo-cinematografico](skills/pi-ensayo-cinematografico/SKILL.md) | La misma producción común |
 | Sólo mezcla, color, subtítulos, render o corrección | Conservar el estilo vigente del proyecto | produccion-audiovisual |
+| Texto en pantalla al inicio de un reel o short | [gancho-texto-apilado](skills/gancho-texto-apilado/SKILL.md) | Trae su propio motor (Python y FFmpeg) |
+| Subtítulo de una palabra al centro | [subtitulos-inversos-palabra](skills/subtitulos-inversos-palabra/SKILL.md) | Trae su propio motor (Python y FFmpeg) |
 | «Como el café», Wikimedia Vertical | [ensayo-documental-vertical original](SKILL.md) | Conservar su flujo y herramientas |
 
 ## Qué aporta cada una
 
 - **Reflexivo/melancólico:** continuidad del argumento, detalles humanos, presencia/ausencia/recuerdo, ritmo e intimidad; arco musical y silencios. No convierte mariachi, velas, duelo o Super8 en requisitos universales.
 - **Producción:** montaje, máscaras, cámara, color, mezcla, SFX, dependencias, render incremental, recuperación y QA. No impone emoción, paleta, fuente o formato. Usa las skills HyperFrames/Tesseract/Earshot disponibles; no las instala ni conecta proveedores.
+- **Gancho y subtítulo de texto:** neón blanco con letra transparente que deja ver el plano, un solo acento rojo y palabras sincronizadas con la voz. El gancho termina donde empieza el subtítulo. Cada una incluye fuentes OFL, y una segunda identidad (`referencia`) que reproduce las medidas del reel analizado. Requieren `pillow`, `numpy` y FFmpeg; transcribir la voz requiere además `faster-whisper`.
 - **Dune:** preserva el tratamiento aprobado el31/oct/2026 y sus [referencias](skills/pi-ensayo-cinematografico/references/DUNE-V4-APROBADO.json), [recetas visuales](skills/pi-ensayo-cinematografico/references/RECETAS-VISUALES.md), [audio](skills/pi-ensayo-cinematografico/references/RECETAS-AUDIO.md) y [archivo](skills/pi-ensayo-cinematografico/references/ARCHIVO-Y-DEPENDENCIAS.md). El [código seleccionado](examples/dune-v4/README.md) y las recetas históricas son casos, no cuotas para otros géneros.
 
 La dirección de Día de Muertos conserva el aprendizaje y sus límites en una referencia de pieza, sin distribuir la película, voz, música, capturas humanas o conversaciones privadas. Los cambios técnicos por capa se mantienen una sola vez en producción.
@@ -22,7 +25,7 @@ La dirección de Día de Muertos conserva el aprendizaje y sus límites en una r
 Python3, desde el clon:
 
 ```powershell
-# Instalación por proyecto: crea las tres carpetas hermanas.
+# Instalación por proyecto: crea las carpetas hermanas.
 python scripts/install_style.py
 
 # Perfiles de usuario YA existentes. No crea ni autentica cuentas.
